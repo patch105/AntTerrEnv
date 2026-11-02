@@ -71,7 +71,7 @@ names(ice_free_domain_1km) <- "ice_free_domain"
 writeRaster(ice_free_domain_1km, here("Data/ice_free_domain_1km.tif"), overwrite = T)
 
 
-# 2B. FUTURE ice-free areas, from Lee et al. (2017) 
+# 2B. ** OPTIONAL: FUTURE ice-free areas, from Lee et al. (2017) 
 # Downloaded from: http://dx.doi.org/doi:10.4225/15/585216f8703d0 (Lee & Terauds, 2017) 
 
 # Load the future ice-free layer as a shapefile
@@ -91,7 +91,6 @@ ice_free_future_domain_100m <- mask(Ant_extent_grid_100m, ice_free_future, updat
 names(ice_free_future_domain_100m) <- "ice_free_future_domain" 
 
 writeRaster(ice_free_future_domain_100m, here("Data/ice_free_future_domain_100m.tif"), overwrite = T)
-
 
 
 
